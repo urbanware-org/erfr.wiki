@@ -127,7 +127,7 @@ A few hours later, after working on some other projects, I had a little break an
 Looking for a drink, the first word I have read was "Erfrischungsgetränke" (German for "soft drinks"). At this moment I remembered the name concept and realized, my encryption project is going to be called *Erfr*.
 
 Therefore, the word *Erfr* does not have a certain meaning. Maybe there are languages where it has, but that would be purely coincidental. It could be seen as a rough abbreviation for
-***E**nc***r**ypt**
+***E****nc****r****ypt*
 ***F**iles* *with*
 ***R**andom* *bytes*. In order to simplify pronunciation, the name *Erfr* is officially pronounced like the words "air" and "far" together, which results in "airfar".
 
