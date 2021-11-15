@@ -95,7 +95,7 @@ The so called **post-obfuscator** afterwards obfuscates already existing encrypt
 
 ## End of life
 
-<img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" height="96px" width="96px" align="left"/>On March 2018 the project has officially been **discontinued**.
+<img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" height="96px" width="96px" align="left"/>On March 2018 the project was **discontinued**.
 
 There are multiple reasons for this decision. First of all, using the one-time pad technique is not really common.
 
