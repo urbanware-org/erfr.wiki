@@ -4,7 +4,7 @@
 *   [Encryption engine](#encryption-engine)
 *   [Key generation](#key-generation)
 *   [Components](#components)
-*   [End of life](#end-of-life)
+*   [End-of-life](#end-of-life)
 *   [Useless facts](#useless-facts)
 
 ----
@@ -93,7 +93,7 @@ The so called **post-obfuscator** afterwards obfuscates already existing encrypt
 
 [Top](#)
 
-## End of life
+## End-of-life
 
 <img src="https://raw.githubusercontent.com/urbanware-org/hello_world/main/stuff/sign_deadend/sign_deadend_96x96.png" alt="Dead end sign" height="96px" width="96px" align="left"/>On March 2018 the project was officially **discontinued**.
 
